@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maitreyee Joshi — Full Stack Java Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- cursor-following ambient glow (dark mode only) -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- twinkling star field, fades out in light mode -->
+<div class="star-field" id="starField"></div>
+
+<!-- top "compile progress" bar -->
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ============ TAB BAR / NAV ============ -->
+<header class="tabbar" id="tabbar">
+  <div class="tabbar-left">
+    <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+    <span class="tab-title">Portfolio.java</span>
+  </div>
+  <button class="explorer-toggle" id="explorerToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="tabbar-right" id="tabbarNav">
+    <a href="#about" class="nav-link">about</a>
+    <a href="#skills" class="nav-link">skills</a>
+    <a href="#projects" class="nav-link">projects</a>
+    <a href="#experience" class="nav-link">experience</a>
+    <a href="#education" class="nav-link">education</a>
+    <a href="#contact" class="nav-link">contact</a>
+  </nav>
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle day and night mode">
+    <span class="theme-toggle-track">
+      <span class="theme-icon sun">☀️</span>
+      <span class="theme-icon moon">🌙</span>
+      <span class="theme-thumb"></span>
+    </span>
+  </button>
+</header>
+
+<!-- ============ HERO : CODE EDITOR ============ -->
+<section class="hero" id="hero">
+  <div class="hero-orb orb-1"></div>
+  <div class="hero-orb orb-2"></div>
+  <div class="hero-orb orb-3"></div>
+  <div class="editor-window">
+    <div class="editor-chrome">
+      <div class="chrome-dots">
+        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+      </div>
+      <span class="chrome-filename">Portfolio.java</span>
+    </div>
+    <div class="editor-body">
+      <div class="gutter">
+        <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+      </div>
+      <div class="code-content">
+        <pre id="typedCode" class="code-typed"></pre>
+        <span class="cursor" id="typeCursor">&nbsp;</span>
+      </div>
+    </div>
+    <div class="editor-footer">
+      <span>UTF-8</span><span>Java</span><span class="blinking-live">● Ln 10, Col 1</span>
+    </div>
+  </div>
+
+  <div class="hero-cta">
+    <a href="#projects" class="btn btn-primary">View Projects</a>
+    <a href="assets/Maitreyee_Joshi_Resume.pdf" class="btn btn-ghost" download>Download Resume</a>
+    <a href="#contact" class="btn btn-ghost">Contact Me</a>
+  </div>
+
+  <div class="scroll-hint">
+    <span>scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="section-head reveal">
+    <span class="file-icon">📄</span>
+    <h2>About<span class="ext">.java</span></h2>
+  </div>
+  <div class="panel about-panel reveal">
+    <p class="comment">// career summary</p>
+    <p class="about-text">
+      CSE graduate <span class="tag">(2025, CGPA 8.7)</span> who enjoys building secure, end-to-end web
+      applications — getting the details right matters to me, from database design to a polished UI.
+      Experienced in Java and full-stack web development. Active open-source contributor
+      <span class="tag">(GSSoC 2026)</span> and Google Cloud Arcade Champion. Currently seeking full-time
+      roles as a <span class="highlight">Java Developer</span>, <span class="highlight">Full Stack Developer</span>,
+      or <span class="highlight">Software Engineer</span>.
+    </p>
+    <div class="about-stats">
+      <div class="stat reveal">
+        <span class="stat-num" data-target="8.7" data-decimal="true">0</span>
+        <span class="stat-label">CGPA</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num" data-target="3">0</span>
+        <span class="stat-label">Major Projects</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num" data-target="2">0</span>
+        <span class="stat-label">Publications</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num" data-target="2026">0</span>
+        <span class="stat-label">GSSoC Contributor</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills">
+  <div class="section-head reveal">
+    <span class="file-icon">{ }</span>
+    <h2>Skills<span class="ext">.json</span></h2>
+  </div>
+
+  <div class="skills-grid">
+
+    <div class="panel skill-block reveal">
+      <p class="json-key">"languages"</p>
+      <div class="chip-row">
+        <span class="chip">Java</span><span class="chip">SQL</span><span class="chip">HTML5</span>
+        <span class="chip">CSS3</span><span class="chip">JavaScript</span>
+      </div>
+    </div>
+
+    <div class="panel skill-block reveal">
+      <p class="json-key">"frameworks_and_web"</p>
+      <div class="chip-row">
+        <span class="chip">Servlets &amp; JSP</span><span class="chip">Spring (Core)</span><span class="chip">Bootstrap</span>
+      </div>
+    </div>
+
+    <div class="panel skill-block reveal">
+      <p class="json-key">"core_concepts"</p>
+      <div class="chip-row">
+        <span class="chip">OOP</span><span class="chip">REST API</span><span class="chip">CRUD</span>
+        <span class="chip">Session Management</span><span class="chip">JDBC</span>
+      </div>
+    </div>
+
+    <div class="panel skill-block reveal">
+      <p class="json-key">"databases_and_security"</p>
+      <div class="chip-row">
+        <span class="chip">MySQL</span><span class="chip">BCrypt Hashing</span><span class="chip">OTP Recovery</span>
+      </div>
+    </div>
+
+    <div class="panel skill-block reveal">
+      <p class="json-key">"libraries_and_tools"</p>
+      <div class="chip-row">
+        <span class="chip">JavaMail API</span><span class="chip">iText PDF</span><span class="chip">Chart.js</span>
+        <span class="chip">Maven</span><span class="chip">Apache Tomcat 11</span><span class="chip">Git</span>
+        <span class="chip">GitHub</span><span class="chip">Eclipse IDE</span><span class="chip">VS Code</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects">
+  <div class="section-head reveal">
+    <span class="file-icon">📁</span>
+    <h2>Projects<span class="ext">/</span></h2>
+  </div>
+
+  <div class="projects-list">
+
+    <!-- Featured project -->
+    <article class="panel project-card featured reveal">
+      <div class="project-top">
+        <span class="file-icon-small">☕</span>
+        <h3>SpendWise.java <span class="project-sub">— Personal Finance Manager</span></h3>
+        <a href="https://github.com/Maitreyee2003/SpendWise" target="_blank" rel="noopener" class="gh-link">GitHub ↗</a>
+      </div>
+      <div class="chip-row small">
+        <span class="chip">Java Servlets</span><span class="chip">JSP</span><span class="chip">MySQL</span>
+        <span class="chip">Apache Tomcat</span><span class="chip">JavaScript</span><span class="chip">Chart.js</span>
+        <span class="chip">iText</span><span class="chip">JavaMail API</span>
+      </div>
+      <ul class="project-points">
+        <li>Full-stack expense tracking dashboard with real-time tracking across 6 expense categories, monthly budget alerts, and a 12-month annual overview grid.</li>
+        <li>Secured user authentication with BCrypt password hashing and a 3-step OTP-based Forgot Password system via JavaMail API (Gmail SMTP) with 10-minute token expiry.</li>
+        <li>Automated PDF report engine using iText — category-wise breakdown, income vs expense analysis, and net savings summary.</li>
+        <li>Chart.js donut charts for visualization, a soft-delete Recycle Bin, and an animated glassmorphism UI with toast notifications.</li>
+      </ul>
+    </article>
+
+    <!-- second project -->
+    <article class="panel project-card reveal">
+      <div class="project-top">
+        <span class="file-icon-small">🗂️</span>
+        <h3>EmployeeManagementSystem.java</h3>
+      </div>
+      <div class="chip-row small">
+        <span class="chip">Core Java</span><span class="chip">MySQL</span><span class="chip">HTML5</span>
+        <span class="chip">CSS3</span><span class="chip">Bootstrap</span>
+      </div>
+      <ul class="project-points">
+        <li>Lifecycle management application using core Java for secure CRUD database operations.</li>
+        <li>Clean, responsive UI with HTML5, CSS3, and Bootstrap ensuring high application responsiveness.</li>
+      </ul>
+    </article>
+
+    <!-- third project -->
+    <article class="panel project-card reveal">
+      <div class="project-top">
+        <span class="file-icon-small">🤖</span>
+        <h3>VoiceActivatedRoboticChild.ino</h3>
+      </div>
+      <div class="chip-row small">
+        <span class="chip">Arduino</span><span class="chip">ISD1820 Voice Module</span><span class="chip">Bluetooth</span>
+        <span class="chip">DC Motors</span><span class="chip">Motor Driver Circuit</span>
+      </div>
+      <ul class="project-points">
+        <li>Voice-activated robotic child performing interactive actions — crying, laughing, singing, dancing — in real time.</li>
+        <li>Integrated ISD1820 voice module and Bluetooth mobile app control; programmed DC motor driver logic for synchronized movement.</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE / LEADERSHIP ============ -->
+<section class="section" id="experience">
+  <div class="section-head reveal">
+    <span class="file-icon">📜</span>
+    <h2>Activity<span class="ext">.log</span></h2>
+  </div>
+
+  <div class="panel timeline-panel reveal">
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <span class="ts">[2026]</span>
+        <div>
+          <h4>Selected Contributor — GirlScript Summer of Code (GSSoC)</h4>
+          <p>Active open-source contributor in the 2026 cohort.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <span class="ts">[2026]</span>
+        <div>
+          <h4>Champion Tier — Google Cloud Arcade Facilitator Program</h4>
+          <p>Reached the top completion tier across Google Cloud hands-on labs.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <span class="ts">[2022–2025]</span>
+        <div>
+          <h4>Student Coordinator — Training &amp; Placement Cell</h4>
+          <p>Managed campus placement drives and corporate outreach.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <span class="ts">[2025]</span>
+        <div>
+          <h4>3rd Place — National Level Technical Paper Presentation, COET Akola</h4>
+          <p>Topic: "Alexa vs Siri".</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <span class="ts">[2024]</span>
+        <div>
+          <h4>Quarterfinalist — MaTPO Group Discussion Idol</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel reveal publications-panel">
+    <p class="json-key">"publications"</p>
+    <ul class="project-points">
+      <li>"Voice Controlled Robo Child" — International Journal of Science, Engineering and Technology (Apr 2025)</li>
+      <li>"RoboKid: A Voice-Guided Robo" — International Journal for Research in Applied Science and Engineering Technology (Apr 2025)</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ EDUCATION / CERTIFICATIONS ============ -->
+<section class="section" id="education">
+  <div class="section-head reveal">
+    <span class="file-icon">🎓</span>
+    <h2>Education<span class="ext">.md</span></h2>
+  </div>
+
+  <div class="edu-grid">
+    <div class="panel reveal">
+      <h4>Bachelor of Engineering — Computer Science</h4>
+      <p class="edu-meta">College of Engineering &amp; Technology, Akola &nbsp;|&nbsp; 2021 – 2025</p>
+      <p class="edu-meta">CGPA: <strong>8.7</strong></p>
+    </div>
+    <div class="panel reveal">
+      <h4>Higher Secondary Certificate (HSC)</h4>
+      <p class="edu-meta">Govt. Technical College, Akola &nbsp;|&nbsp; 2019 – 2021</p>
+      <p class="edu-meta">Grade: <strong>91%</strong></p>
+    </div>
+  </div>
+
+  <div class="panel reveal cert-panel">
+    <p class="json-key">"certifications"</p>
+    <ul class="project-points">
+      <li>Advance Diploma in Full Stack Java Developer — Profound Edutech (Jan 2026)</li>
+      <li>Cloud Computing — NPTEL (Score: 81%)</li>
+      <li>DBMS — NPTEL</li>
+      <li>SQL (Basic) — HackerRank</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="section-head reveal">
+    <span class="file-icon">&gt;_</span>
+    <h2>Contact<span class="ext">.sh</span></h2>
+  </div>
+
+  <div class="panel terminal-panel reveal">
+    <div class="terminal-header">
+      <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+      <span class="chrome-filename">bash — contact</span>
+    </div>
+    <div class="terminal-body">
+      <p><span class="prompt">$</span> whoami</p>
+      <p class="terminal-output">Maitreyee Joshi — Software Engineer, Pune, India</p>
+      <p><span class="prompt">$</span> cat contact_info.txt</p>
+      <div class="contact-links">
+        <a href="mailto:maitreyeejoshi2003@gmail.com" class="contact-link">
+          <span class="c-label">email</span> maitreyeejoshi2003@gmail.com
+        </a>
+        <a href="tel:+917559499955" class="contact-link">
+          <span class="c-label">phone</span> +91 75594 99955
+        </a>
+        <a href="https://linkedin.com/in/maitreyeejoshi01" target="_blank" rel="noopener" class="contact-link">
+          <span class="c-label">linkedin</span> linkedin.com/in/maitreyeejoshi01
+        </a>
+        <a href="https://github.com/Maitreyee2003" target="_blank" rel="noopener" class="contact-link">
+          <span class="c-label">github</span> github.com/Maitreyee2003
+        </a>
+      </div>
+      <p><span class="prompt">$</span> <span class="type-cursor-inline" id="terminalCursor">_</span></p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>// built by Maitreyee Joshi — compiled with HTML, CSS &amp; JavaScript</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
