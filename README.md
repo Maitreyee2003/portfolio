@@ -12,8 +12,8 @@ Software Engineer | Full Stack Java Developer, based in Pune, India.
 CSE graduate (2025, CGPA 8.7). Experienced in Java and full-stack web development, active open-source contributor (GSSoC 2026), and Google Cloud Arcade Champion.
 
 - 📧 maitreyeejoshi2003@gmail.com
-- 🔗 LinkedIn: linkedin.com/in/maitreyeejoshi01
-- 💻 GitHub: github.com/Maitreyee2003
+- 🔗 LinkedIn: [linkedin.com/in/maitreyeejoshi01]([url](https://www.linkedin.com/in/maitreyeejoshi01/))
+- 💻 GitHub: [github.com/Maitreyee2003]([url](https://github.com/Maitreyee2003))
 
 ---
 
